@@ -113,6 +113,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2029-stone-game-ix](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2029-stone-game-ix) |
+| [2256-minimum-average-difference](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -214,6 +215,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | ------- |
 | [1140-stone-game-ii](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Nim Game
