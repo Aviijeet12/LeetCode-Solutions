@@ -117,6 +117,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2029-stone-game-ix](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -169,6 +170,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | [1510-stone-game-iv](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1563-stone-game-v) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3693-climbing-stairs-ii](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/3693-climbing-stairs-ii) |
 ## Recursion
 |  |
@@ -217,6 +219,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Prefix Sum
 |  |
 | ------- |
