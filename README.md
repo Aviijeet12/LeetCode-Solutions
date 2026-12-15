@@ -116,6 +116,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | [1672-richest-customer-wealth](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
@@ -219,6 +220,7 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Prefix Sum
 |  |
@@ -312,4 +314,12 @@ This repository contains my solutions to **LeetCode problems**, primarily implem
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/0164-maximum-gap) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Aviijeet12/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
